@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MiniMart — thoughtful everyday finds." />
+  <title>MiniMart — Everyday finds, made simple</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="MiniMart home"><span class="brand-mark">m</span> minimart<span class="brand-dot">.</span></a>
+    <nav class="desktop-nav">
+      <a href="#shop">Shop</a>
+      <a href="#about">Our story</a>
+    </nav>
+    <button class="cart-button" id="cartToggle" aria-label="Open shopping cart">
+      <span>Bag</span><span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-line"></span> THE EVERYDAY EDIT</span>
+        <h1>Good things.<br><em>Simply found.</em></h1>
+        <p>Thoughtful picks for your everyday life. Discover useful essentials with a little extra style.</p>
+        <a class="primary-button" href="#shop">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span class="note-star">✳</span> Curated for the way you live</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&q=90" alt="A curated collection of everyday lifestyle items" />
+        </div>
+        <div class="floating-tag"><span class="tag-dot"></span> A little something for you</div>
+        <div class="hero-index">01 <span>—</span> 06</div>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">THE COLLECTION</span>
+          <h2>Find your <em>favourite.</em></h2>
+        </div>
+        <p>Useful things, good design, and everyday prices.</p>
+      </div>
+      <div class="filter-row">
+        <div class="filters" id="filters">
+          <button class="filter-chip active" data-category="All">All items</button>
+          <button class="filter-chip" data-category="Accessories">Accessories</button>
+          <button class="filter-chip" data-category="Footwear">Footwear</button>
+          <button class="filter-chip" data-category="Electronics">Electronics</button>
+          <button class="filter-chip" data-category="Lifestyle">Lifestyle</button>
+        </div>
+        <span class="product-total" id="productTotal">Loading products...</span>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <div class="loading-card">Finding the good stuff...</div>
+      </div>
+    </section>
+
+    <section class="story-strip" id="about">
+      <div class="story-symbol">✳</div>
+      <div><span class="eyebrow">LESS, BUT BETTER</span><h2>Everyday essentials.<br><em>Picked with purpose.</em></h2></div>
+      <p>MiniMart is a small demo store built to make online shopping feel easy. Browse the collection, add your picks, and place a sample order.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="/"><span class="brand-mark">m</span> minimart<span class="brand-dot">.</span></a>
+    <span>© 2026 MiniMart. Learning project demo.</span>
+    <span>Made for everyday living <span class="footer-heart">♥</span></span>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header">
+      <div><span class="eyebrow">YOUR SELECTION</span><h2>Your bag <span id="drawerCount">(0)</span></h2></div>
+      <button class="icon-button" id="closeCart" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart">Your bag is waiting for something lovely.</div></div>
+    <div class="drawer-bottom">
+      <div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <p class="demo-note">Sample checkout only — no payment is collected.</p>
+      <button class="primary-button checkout-button" id="checkoutButton">Continue to checkout <span>→</span></button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="checkout-modal">
+      <button class="icon-button modal-close" id="closeCheckout" aria-label="Close checkout">✕</button>
+      <span class="eyebrow">ALMOST YOURS</span>
+      <h2>One last <em>thing.</em></h2>
+      <p class="modal-intro">Enter your details to place this sample order.</p>
+      <form id="checkoutForm">
+        <label for="customerName">Your name</label>
+        <input id="customerName" name="customerName" type="text" placeholder="Alex Morgan" maxlength="120" required />
+        <label for="customerEmail">Email address</label>
+        <input id="customerEmail" name="customerEmail" type="email" placeholder="alex@example.com" maxlength="190" required />
+        <button class="primary-button checkout-button" type="submit">Place sample order <span>→</span></button>
+      </form>
+      <p class="form-message" id="formMessage" role="status"></p>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/script.js"></script>
+</body>
+</html>
