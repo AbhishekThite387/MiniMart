@@ -271,18 +271,24 @@ To avoid unnecessary AWS charges:
 
 ---
 
+---
+
 ## 👨‍💻 Author
 
 **Abhishek Thite**
 
 Cloud & DevOps Enthusiast
 
-\<p> \<a href="[https://github.com/AbhishekThite387](https://github.com/AbhishekThite387)">GitHub\</a> \</p>
+[GitHub Profile](https://github.com/AbhishekThite387)
 
 ---
 
-\<p align="center"> ⭐ If you find this project useful, consider giving it a star! \</p>
+<p align="center">
+  ⭐ If you find this project useful, consider giving it a star!
+</p>
 
-\<p align="center"> \<b>Built to learn. Deployed to grow. 🚀\</b> \</p>
+<p align="center">
+  <b>Built to learn. Deployed to grow. 🚀</b>
+</p>
 
 > **Disclaimer:** MiniMart is a learning/demo application. It does not process real payments and is not production-hardened.
