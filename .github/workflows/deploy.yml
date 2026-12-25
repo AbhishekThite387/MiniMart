@@ -37,19 +37,6 @@ jobs:
       - name: Build Docker image
         run: docker build -t minimart:${{ github.sha }} .
 
-      - name: Debug OIDC claims
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const token = await core.getIDToken('sts.amazonaws.com');
-            const payload = JSON.parse(
-              Buffer.from(token.split('.')[1], 'base64url').toString()
-            );
-
-            core.info(`Issuer: ${payload.iss}`);
-            core.info(`Audience: ${JSON.stringify(payload.aud)}`);
-            core.info(`Subject: ${payload.sub}`);
-
       - name: Configure AWS credentials using OIDC
         if: github.event_name == 'push'
         uses: aws-actions/configure-aws-credentials@v4
@@ -73,3 +60,13 @@ jobs:
           docker tag minimart:${IMAGE_TAG} ${REGISTRY}/${REPOSITORY}:latest
           docker push ${REGISTRY}/${REPOSITORY}:${IMAGE_TAG}
           docker push ${REGISTRY}/${REPOSITORY}:latest
+
+      
+      - name: Deploy to Elastic Beanstalk
+        uses: aws-actions/aws-elasticbeanstalk-deploy@v1
+        with:
+          aws-region: eu-west-1
+          application-name: MiniMart
+          environment-name: MiniMart-env
+          image-uri: 097743207604.dkr.ecr.eu-west-1.amazonaws.com/minimart:${{ github.sha }}
+
