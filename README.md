@@ -1,25 +1,25 @@
 # 🛒 MiniMart
 
-\<h2 align="center">Cloud & DevOps — Two-Tier E-Commerce Application on AWS\</h2>
+<h2 align="center">Cloud & DevOps — Two-Tier E-Commerce Application on AWS</h2>
 
-\<p align="center">
+<p align="center">
 A containerized Node.js application with automated CI/CD deployment using GitHub Actions and AWS Elastic Beanstalk.
-\</p>
+</p>
 
-\<p align="center">
-\<b>Node.js · Express.js · MySQL · Docker · GitHub Actions · Amazon ECR · AWS Elastic Beanstalk · Amazon RDS\</b>
-\</p>
+<p align="center">
+<b>Node.js · Express.js · MySQL · Docker · GitHub Actions · Amazon ECR · AWS Elastic Beanstalk · Amazon RDS</b>
+</p>
 
-\<p align="center">
-\<img src="[https://img.shields.io/badge/Node.js-22-green?logo=node.js](https://img.shields.io/badge/Node.js-22-green?logo=node.js)" />
-\<img src="[https://img.shields.io/badge/Express.js-Framework-black?logo=express](https://img.shields.io/badge/Express.js-Framework-black?logo=express)" />
-\<img src="[https://img.shields.io/badge/MySQL-Database-blue?logo=mysql](https://img.shields.io/badge/MySQL-Database-blue?logo=mysql)" />
-\<img src="[https://img.shields.io/badge/Docker-Containerization-blue?logo=docker](https://img.shields.io/badge/Docker-Containerization-blue?logo=docker)" />
-\<img src="[https://img.shields.io/badge/GitHub_Actions-CI%2FCD-blue?logo=githubactions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-blue?logo=githubactions)" />
-\<img src="[https://img.shields.io/badge/Amazon_ECR-Container_Registry-orange?logo=amazonaws](https://img.shields.io/badge/Amazon_ECR-Container_Registry-orange?logo=amazonaws)" />
-\<img src="[https://img.shields.io/badge/AWS-Elastic_Beanstalk-orange?logo=amazonaws](https://img.shields.io/badge/AWS-Elastic_Beanstalk-orange?logo=amazonaws)" />
-\<img src="[https://img.shields.io/badge/Amazon_RDS-MySQL-orange?logo=amazonaws](https://img.shields.io/badge/Amazon_RDS-MySQL-orange?logo=amazonaws)" />
-\</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Node.js-22-green?logo=node.js" />
+<img src="https://img.shields.io/badge/Express.js-Framework-black?logo=express" />
+<img src="https://img.shields.io/badge/MySQL-Database-blue?logo=mysql" />
+<img src="https://img.shields.io/badge/Docker-Containerization-blue?logo=docker" />
+<img src="https://img.shields.io/badge/GitHub_Actions-CI%2FCD-blue?logo=githubactions" />
+<img src="https://img.shields.io/badge/Amazon_ECR-Container_Registry-orange?logo=amazonaws" />
+<img src="https://img.shields.io/badge/AWS-Elastic_Beanstalk-orange?logo=amazonaws" />
+<img src="https://img.shields.io/badge/Amazon_RDS-MySQL-orange?logo=amazonaws" />
+</p>
 
 ---
 
