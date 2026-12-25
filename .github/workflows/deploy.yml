@@ -32,3 +32,27 @@ jobs:
 
       - name: Build Docker image
         run: docker build -t minimart:${{ github.sha }} .
+
+      - name: Configure AWS credentials using OIDC
+        if: github.event_name == 'push'
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+
+      - name: Login to Amazon ECR
+        if: github.event_name == 'push'
+        id: login-ecr
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: Build and push image to ECR
+        if: github.event_name == 'push'
+        env:
+          REGISTRY: ${{ vars.AWS_ACCOUNT_ID }}.dkr.ecr.${{ vars.AWS_REGION }}.amazonaws.com
+          REPOSITORY: ${{ vars.ECR_REPOSITORY }}
+          IMAGE_TAG: ${{ github.sha }}
+        run: |
+          docker tag minimart:${IMAGE_TAG} ${REGISTRY}/${REPOSITORY}:${IMAGE_TAG}
+          docker tag minimart:${IMAGE_TAG} ${REGISTRY}/${REPOSITORY}:latest
+          docker push ${REGISTRY}/${REPOSITORY}:${IMAGE_TAG}
+          docker push ${REGISTRY}/${REPOSITORY}:latest
